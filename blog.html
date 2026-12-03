@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Sanjay Thakor</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="index.html" class="logo">SANJAY<span>.THAKOR</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle">☰</button>
+  </nav>
+</header>
+
+<section style="padding-top:60px">
+  <div class="container">
+    <div class="section-head">
+      <div class="tag">Blog</div>
+      <h2>Articles on Security &amp; Development</h2>
+    </div>
+
+    <div class="search-row">
+      <input id="blogSearch" type="text" placeholder="Search articles...">
+    </div>
+
+    <div class="filter-row" data-target="#blogGrid">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="Web Application Security">Web App Security</button>
+      <button class="filter-btn" data-filter="Bug Bounty">Bug Bounty</button>
+      <button class="filter-btn" data-filter="OWASP Top 10">OWASP Top 10</button>
+      <button class="filter-btn" data-filter="Penetration Testing">Pentesting</button>
+      <button class="filter-btn" data-filter="Web Development">Web Dev</button>
+    </div>
+
+    <div class="grid grid-3" id="blogGrid">
+      <a class="card blog-card" href="article.html" data-category="Web Application Security">
+        <img src="assets/blog-placeholder.jpg" alt="" style="border-radius:10px;margin-bottom:14px;aspect-ratio:16/9;object-fit:cover">
+        <span class="tag-pill">Web Application Security</span>
+        <h3 style="margin-top:10px">Sample Article Title — Replace Me</h3>
+        <p>One or two line summary of the article goes here.</p>
+        <div class="article-meta"><span>5 min read</span><span>Jan 2026</span></div>
+      </a>
+      <a class="card blog-card" href="article.html" data-category="OWASP Top 10">
+        <img src="assets/blog-placeholder.jpg" alt="" style="border-radius:10px;margin-bottom:14px;aspect-ratio:16/9;object-fit:cover">
+        <span class="tag-pill">OWASP Top 10</span>
+        <h3 style="margin-top:10px">Second Sample Article</h3>
+        <p>Short description / excerpt.</p>
+        <div class="article-meta"><span>7 min read</span><span>Feb 2026</span></div>
+      </a>
+    </div>
+
+    <div class="pagination">
+      <button class="active">1</button>
+      <button>2</button>
+      <button>3</button>
+    </div>
+    <p style="color:var(--text2);font-size:13px;margin-top:20px">This is a static demo blog grid. Duplicate <code>.blog-card</code> for each article you write, and point each to its own article HTML page using <code>article.html</code> as a template.</p>
+  </div>
+</section>
+
+<footer><div class="container">&copy; 2026 Sanjay Thakor.</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

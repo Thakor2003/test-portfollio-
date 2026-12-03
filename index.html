@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanjay Thakor — Cybersecurity Researcher & Web Developer</title>
+<meta name="description" content="Sanjay Thakor — Cybersecurity Researcher & Web Developer based in Patan, Gujarat. Web application security, penetration testing, and secure web development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html" class="logo">SANJAY<span>.THAKOR</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle">☰</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="eyebrow">Available for Internships &amp; Security Research</div>
+    <h1>SANJAY <span class="accent">THAKOR</span></h1>
+    <p class="tagline" style="font-weight:600;color:var(--text);margin-bottom:8px">Cybersecurity Researcher &amp; Web Developer</p>
+    <p class="tagline">I explore web application security, identify vulnerabilities, and build modern digital experiences. My interests include penetration testing, vulnerability research, and secure web development.</p>
+    <div class="btn-row">
+      <a href="#projects" class="btn btn-primary">Explore My Work</a>
+      <a href="#research" class="btn btn-ghost">Security Research</a>
+      <a href="assets/resume.pdf" class="btn btn-ghost">Download Resume</a>
+      <a href="#contact" class="btn btn-ghost">Contact Me</a>
+    </div>
+
+    <div class="terminal">
+      <div class="terminal-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></div>
+      <div class="terminal-body">
+        <div><span class="prompt">$</span> whoami</div>
+        <div class="out">Cybersecurity Researcher</div>
+        <br>
+        <div><span class="prompt">$</span> interests</div>
+        <div class="out">Web Security | Penetration Testing | Development</div>
+      </div>
+    </div>
+
+    <div class="social-row">
+      <a href="https://linkedin.com/in/REPLACE_ME" target="_blank">LinkedIn</a>
+      <a href="https://github.com/REPLACE_ME" target="_blank">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-head">
+      <div class="tag">About Me</div>
+      <h2>Background &amp; Focus</h2>
+    </div>
+    <div class="grid grid-2" style="align-items:center">
+      <div>
+        <img src="assets/profile.jpg" alt="Sanjay Thakor" style="border-radius:var(--radius);border:1px solid var(--border)">
+      </div>
+      <div>
+        <p style="color:var(--text2);margin-bottom:16px">
+          I'm a B.E. Computer Science and Engineering student at L.C. Institute of Technology, currently working as a Cybersecurity Intern at WhiteNet.
+        </p>
+        <p style="color:var(--text2);margin-bottom:16px">
+          My focus is web application security — finding and understanding real vulnerability classes through hands-on lab work — alongside building secure, modern web applications using React and Next.js.
+        </p>
+        <p style="color:var(--text2)">
+          I'm actively developing practical penetration testing skills through structured labs and researching how security principles apply to real-world development.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="background:var(--bg2)">
+  <div class="container">
+    <div class="section-head">
+      <div class="tag">Technical Skills</div>
+      <h2>What I Work With</h2>
+    </div>
+    <div class="grid grid-2">
+      <div class="skill-cat">
+        <h3>Cybersecurity</h3>
+        <div class="skill-tags">
+          <span>OWASP Top 10</span><span>Web App Pentesting</span><span>SQL Injection</span>
+          <span>XSS</span><span>IDOR</span><span>Broken Access Control</span>
+          <span>Authentication Testing</span><span>API Security Testing</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <h3>Security Tools</h3>
+        <div class="skill-tags">
+          <span>Burp Suite</span><span>Kali Linux</span><span>Nmap</span>
+          <span>Nuclei</span><span>SQLmap</span><span>Docker</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <h3>Programming</h3>
+        <div class="skill-tags">
+          <span>Python</span><span>PHP</span><span>JavaScript</span>
+          <span>SQL</span><span>HTML</span><span>CSS</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <h3>Development</h3>
+        <div class="skill-tags">
+          <span>React</span><span>Next.js</span><span>Node.js</span>
+          <span>Tailwind CSS</span><span>REST APIs</span><span>Database Integration</span>
+        </div>
+      </div>
+    </div>
+    <p style="color:var(--text2);font-size:13px;margin-top:24px">* Remove any tool/skill above you don't actively use — keep this list honest.</p>
+  </div>
+</section>
+
+<!-- SECURITY RESEARCH -->
+<section id="research">
+  <div class="container">
+    <div class="section-head">
+      <div class="tag">Security Research</div>
+      <h2>Lab Work &amp; Vulnerability Research</h2>
+      <div class="disclaimer">All research below was performed in authorized educational/lab environments (PortSwigger Web Security Academy, OWASP Juice Shop, OWASP Bricks). None represents a production vulnerability disclosure.</div>
+    </div>
+
+    <div class="grid grid-3" id="researchGrid">
+      <div class="card"><h3>SQL Injection in MCP Server Tools</h3><p>PortSwigger lab — identified and exploited a SQL injection vector exposed through an MCP server tool interface.</p><span class="badge">SQL Injection</span></div>
+      <div class="card"><h3>Broken Access Control in MCP</h3><p>Analyzed access control enforcement gaps in an MCP tool implementation.</p><span class="badge">Access Control</span></div>
+      <div class="card"><h3>Hidden MCP Tools</h3><p>Lab exercise on discovering and abusing undocumented/hidden MCP tool endpoints.</p><span class="badge">Enumeration</span></div>
+      <div class="card"><h3>Authentication Fails Open</h3><p>Explored a fail-open authentication logic flaw in a lab authentication flow.</p><span class="badge">Authentication</span></div>
+      <div class="card"><h3>Session ID Authentication</h3><p>Lab research into weaknesses of session-ID-based authentication schemes.</p><span class="badge">Session Management</span></div>
+      <div class="card"><h3>OAuth Account Takeover via Dynamic Client Registration</h3><p>PortSwigger lab demonstrating account takeover through abuse of OAuth dynamic client registration.</p><span class="badge">OAuth</span></div>
+      <div class="card"><h3>OWASP Juice Shop Testing</h3><p>Ongoing structured security testing against the OWASP Juice Shop intentionally vulnerable application.</p><span class="badge">Web App Security</span></div>
+      <div class="card"><h3>OWASP Bricks Research</h3><p>Vulnerability research using the OWASP Bricks training platform.</p><span class="badge">Web App Security</span></div>
+      <div class="card"><h3>PHP2Shell Security Lab</h3><p>Research lab exploring PHP-based shell upload and exploitation vectors.</p><span class="badge">File Upload</span></div>
+    </div>
+    <p style="color:var(--text2);font-size:13px;margin-top:20px">Each entry can be expanded into its own detail page with methodology, impact, remediation, and documentation links as you write them up.</p>
+  </div>
+</section>
+
+<!-- WEB DEV PROJECTS -->
+<section id="projects" style="background:var(--bg2)">
+  <div class="container">
+    <div class="section-head">
+      <div class="tag">Web Development Projects</div>
+      <h2>Things I've Built</h2>
+    </div>
+
+    <div class="filter-row" data-target="#projectsGrid">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="React">React</button>
+      <button class="filter-btn" data-filter="Next.js">Next.js</button>
+      <button class="filter-btn" data-filter="Node.js">Node.js</button>
+    </div>
+
+    <div class="grid grid-3" id="projectsGrid">
+      <div class="card project-card" data-tech="Next.js">
+        <img src="assets/project-placeholder.jpg" alt="">
+        <h3>Project Name</h3>
+        <p>Short description of the project — replace with your real project details.</p>
+        <span class="badge">Next.js</span><span class="badge">Tailwind</span>
+        <div class="project-links">
+          <a href="#" target="_blank">GitHub</a>
+          <a href="#" target="_blank">Live Demo</a>
+        </div>
+      </div>
+      <div class="card project-card" data-tech="React">
+        <img src="assets/project-placeholder.jpg" alt="">
+        <h3>Project Name</h3>
+        <p>Short description of the project — replace with your real project details.</p>
+        <span class="badge">React</span><span class="badge">Node.js</span>
+        <div class="project-links">
+          <a href="#" target="_blank">GitHub</a>
+          <a href="#" target="_blank">Live Demo</a>
+        </div>
+      </div>
+    </div>
+    <p style="color:var(--text2);font-size:13px;margin-top:16px">Duplicate the card above for each real project — add your own name, stack, and links.</p>
+  </div>
+</section>
+
+<!-- EXPERIENCE + EDUCATION -->
+<section id="experience">
+  <div class="container">
+    <div class="section-head">
+      <div class="tag">Experience &amp; Education</div>
+      <h2>Timeline</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="date">Current</div>
+        <h3>Cybersecurity Intern — WhiteNet</h3>
+        <p>Hands-on exposure to web application security assessment and research.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="date">In Progress</div>
+        <h3>B.E. Computer Science and Engineering</h3>
+        <p>L.C. Institute of Technology</p>
+      </div>
+    </div>
+    <p style="color:var(--text2);font-size:13px;margin-top:20px">* Add exact start/end dates once confirmed — none are invented here.</p>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" style="background:var(--bg2)">
+  <div class="container">
+    <div class="section-head">
+      <div class="tag">Certifications &amp; Achievements</div>
+      <h2>Verified Credentials</h2>
+    </div>
+    <div class="grid grid-3" id="certsGrid">
+      <div class="card cert-card">
+        <img src="assets/cert-placeholder.jpg" alt="">
+        <h3>Certificate Title</h3>
+        <p class="issuer">Issuer • Date</p>
+        <a href="#" target="_blank">Verify →</a>
+      </div>
+    </div>
+    <p style="color:var(--text2);font-size:13px;margin-top:16px">Replace with your real certificates — duplicate the card for each one.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head">
+      <div class="tag">Contact</div>
+      <h2>Let's Talk</h2>
+      <p>Open to internships, security research collaboration, and freelance web development work.</p>
+    </div>
+    <form id="contactForm" style="max-width:560px">
+      <div class="form-field"><label>Name</label><input type="text" required></div>
+      <div class="form-field"><label>Email</label><input type="email" required></div>
+      <div class="form-field"><label>Message</label><textarea rows="5" required></textarea></div>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    &copy; 2026 Sanjay Thakor. Built with security in mind. &middot; <a href="https://github.com/REPLACE_ME" target="_blank">GitHub</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
